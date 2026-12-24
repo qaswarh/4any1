@@ -1223,6 +1223,13 @@
                 </li>
               </ul>
             </li>
+            <li>
+              <a
+                href="https://qaswarh.github.io/approvision/"
+                onclick="openToolModal(event, this.href)"
+                >Approvision</a
+              >
+            </li>
             <li id="demo12">
               <a>Job Search</a>
               <ul>
@@ -1271,6 +1278,11 @@
                   >
                 </li>
                 <li>
+                  <a href="https://my.greenhouse.io/dashboard" target="_blank"
+                    >greenhouse</a
+                  >
+                </li>
+                <li>
                   <a
                     href="https://career55.sapsf.eu/careers?company=HCLPRD"
                     target="_blank"
@@ -1299,6 +1311,13 @@
                 <li>
                   <a href="https://inabia.applytojob.com/" target="_blank"
                     >Inabia</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="https://messages.indeed.com/conversations?filter=Inbox"
+                    target="_blank"
+                    >Indeed Inbox</a
                   >
                 </li>
                 <li>
@@ -1706,7 +1725,8 @@
             e.data === "closeAutomationModal" ||
             e.data === "closeOverlayModal" ||
             e.data === "closeAssuranceModal" ||
-            e.data === "closeMulticastQosModal")
+            e.data === "closeMulticastQosModal" ||
+            e.data === "closeApproModal")
         ) {
           closeIpv4v6Modal();
         }
